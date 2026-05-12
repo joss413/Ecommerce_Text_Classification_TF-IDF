@@ -62,10 +62,11 @@ pip install -r requirements.txt
 
 # Download spaCy model
 python -m spacy download en_core_web_sm
+```
 
 ## 🙏 Acknowledgements
 
 [![Kaggle](https://img.shields.io/badge/Kaggle-Ecommerce%20Dataset-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/saurabhshahane/ecommerce-text-classification)
 
 Dataset by Saurabh Shahane. This implementation achieves 98% accuracy using TF-IDF vectorization, Random Forest, and text preprocessing techniques.
-```
+
